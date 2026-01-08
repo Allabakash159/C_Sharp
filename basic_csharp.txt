@@ -1,0 +1,40 @@
+Basic C# Programming Examples
+
+1.  Hello World
+
+    using System;
+
+    class Program {
+        static void Main() {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+
+2.  Variables and Types
+
+    int age = 25;
+    string name = "Alice";
+    double price = 19.99;
+    Console.WriteLine($"Name: {name}, Age: {age}, Price: {price}");
+
+3.  Conditional Statement
+
+    int number = 10;
+    if (number > 5) {
+        Console.WriteLine("Number is greater than 5");
+    } else {
+        Console.WriteLine("Number is 5 or less");
+    }
+
+4.  Loop Example
+
+    for (int i = 0; i < 5; i++) {
+        Console.WriteLine($"Iteration {i}");
+    }
+
+5.  Function Example
+
+    int Add(int a, int b) {
+        return a + b;
+    }
+    Console.WriteLine(Add(3, 4));
